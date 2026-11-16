@@ -2,8 +2,61 @@
    Portfolio stylesheet — Betibeb Aregahegn
    ========================================== */
 
+/* Palette
+   Primary  #0f766e   (teal, same as the logo)
+   Dark     #1f2933   (text)
+   Accent   hsl(25, 74%, 53%)   (amber)
+   Light    #f7f5f0   (page background)
+*/
+
 /* ---------- Base ---------- */
+html {
+  font-size: 16px;
+}
+
 body {
-  background-color: #f4f6f9; /* very light grey-blue */
-  font-family: Arial, sans-serif;
+  background-color: #f7f5f0;
+  color: #1f2933;
+  font-family: 'BBH Bogle', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #0f766e;                      /* hex */
+  font-size: 2.5rem;
+  text-align: center;
+  font-weight: 700;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+  color: rgb(15, 118, 110);            /* the same teal in RGB */
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+h3 {
+  color: hsl(175, 77%, 26%);           /* the same teal in HSL */
+  font-size: 1.2rem;
+}
+
+mark {
+  background-color: rgba(224, 122, 47, 0.35);   /* see-through amber */
+}
+
+a {
+  color: #0f766e;
+  text-decoration: none;
+}
+
+blockquote {
+  font-size: 1.2em;
+  font-style: italic;
+}
+
+code, pre {
+  font-family: 'Courier New', monospace;
 }
