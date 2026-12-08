@@ -263,6 +263,7 @@ aside {
     margin: 1rem 0;
     border: 1px solid #d5dde8;
     border-left: 4px solid #0f766e;
+    overflow: auto;
 }
 
 .card img,
@@ -361,4 +362,26 @@ dialog::backdrop {
     opacity: 1;
 }
 
+/* =======================================
+   Chapter 3 Part II
+   ========================================== */
 
+/* ---------- Lab 21: Float and overflow ---------- */
+
+.screenshot {
+    float: left;
+    width: 45%;
+    margin: 0 1.5rem 1rem 0;
+}
+
+.card h3,
+.card details {
+    clear: both;  /* start below the floated image */
+}
+
+pre {
+    background-color: #22313f;
+    color: #e4e9f0;
+    padding: 1rem;
+    overflow: auto;
+}
