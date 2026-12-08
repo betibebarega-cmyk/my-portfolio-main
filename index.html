@@ -13,7 +13,7 @@
 </head>
 
  <body>
-    <header>
+    <header id="top">
         <canvas id="logo" width="120" height="120">
     Your Name logo
 </canvas>
@@ -36,7 +36,8 @@ onclick="document.getElementById('hireDialog').showModal()">
         Close
     </button>
 </dialog>
- <nav>
+ </header>
+<nav>
  <a href="#about">About</a> 
  <a href="#skills">Skills</a> 
  <a href="#projects">Projects</a> 
@@ -44,8 +45,6 @@ onclick="document.getElementById('hireDialog').showModal()">
  <a href="#contact">Contact</a> 
  <a href="projects.html">All Projects</a>
  </nav>
- </header>
-
  <main>
     <section id="about">
 <h2>About Me</h2>
@@ -159,7 +158,7 @@ allowfullscreen>
  <p>A calculator that adds, subtracts, multiplies and divides.</p>
  </article>
  <article class="card">
- <h3 id="library">Library Management System</h3>
+  <h3 id="library">Library Management System <span class="badge">New</span></h3>
  <img src="images/project-library.png" alt="Screenshot of Library management system"
  width="400" height="250">
  <p>A console program for borrowing and returning books.</p>
@@ -411,5 +410,6 @@ chartCtx.fillRect(230, 70, 40, 60);
 chartCtx.fillText("C++", 235, 145);
 
 </script>
+<a href="#top" class="back-to-top">↑ Top</a>
 </body>
 </html>
