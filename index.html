@@ -13,30 +13,44 @@
 </head>
 
  <body>
-    <header id="top">
-        <canvas id="logo" width="120" height="120">
-    Your Name logo
-</canvas>
-<h1>Betibeb Aregahegn</h1>
- <img src="images/profile.jpg" alt="Portrait of Betibeb Aregahegn"
- title="Betibeb Aregahegn" width="200" height="200">
- <p class="tagline">Software Engineering student and aspiring web developer.</p>
- <button type="button" class="btn" 
-onclick="document.getElementById('hireDialog').showModal()">
-    Hire me
-</button>
+<header id="top">
 
-<dialog id="hireDialog">
-    <h2>Available for Opportunities</h2>
-    <p>I am interested in internship opportunities and web development projects.</p>
-    <p><a href="#contact">Send me a message</a></p>
+    <canvas id="logo" width="120" height="120">
+        Your Name logo
+    </canvas>
 
-    <button type="button"
-    onclick="document.getElementById('hireDialog').close()">
-        Close
-    </button>
-</dialog>
- </header>
+    <img src="images/profile.jpg"
+         alt="Portrait of Betibeb Aregahegn"
+         title="Betibeb Aregahegn"
+         width="200" height="200">
+
+    <div class="hero-text">
+
+        <h1>Betibeb Aregahegn</h1>
+
+        <p class="tagline">
+            Software Engineering student and aspiring web developer.
+        </p>
+
+        <button type="button" class="btn"
+        onclick="document.getElementById('hireDialog').showModal()">
+            Hire me
+        </button>
+
+        <dialog id="hireDialog">
+            <h2>Available for Opportunities</h2>
+            <p>I am interested in internship opportunities and web development projects.</p>
+            <p><a href="#contact">Send me a message</a></p>
+
+            <button type="button"
+            onclick="document.getElementById('hireDialog').close()">
+                Close
+            </button>
+        </dialog>
+
+    </div>
+
+</header>
 <nav>
  <a href="#about">About</a> 
  <a href="#skills">Skills</a> 
@@ -96,22 +110,22 @@ allowfullscreen>
  </ul>
  <h3>Skill Levels</h3>
 
-<p>
+<p class="skill-row">
     <label for="lvl-html">HTML</label>
     <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
 </p>
 
-<p>
+<p class="skill-row">
     <label for="lvl-python">Python</label>
     <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
 </p>
 
-<p>
+<p class="skill-row">
     <label for="lvl-js">JavaScript</label>
     <meter id="lvl-js" value="0.2" min="0" max="1"
     low="0.3" high="0.7" optimum="1">20%</meter>
 </p>
-<p>
+<p class="skill-row">
     <label for="lvl-cpp">C++</label>
     <meter id="lvl-cpp" value="0.5" min="0" max="1">50%</meter>
 
@@ -266,6 +280,8 @@ allowfullscreen>
  <section id="contact">
  <h2>Contact</h2>
 <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
+
+<div class="contact-links">
 <p>Email: <a href="mailto:betibebarega@gmail.com">betibebarega@gmail.com</a></p>
 <p>Phone: <a href="tel:+251964618271">+251&nbsp;964&nbsp;618&nbsp;271</a></p>
 <p>GitHub: <a 
@@ -273,6 +289,8 @@ allowfullscreen>
 <p>LinkedIn: <a 
 href="https://www.linkedin.com/in/betibebarega">linkedin.com/in/betibebarega</a></p>
 <p><a href="files/cv.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr> (PDF)</a></p>
+</div>
+
 <h3>Connect with me</h3>
 <img src="images/connect-banner.png" usemap="#connectmap"
  alt="Connect banner: GitHub, LinkedIn, Email" width="600" height="200">
